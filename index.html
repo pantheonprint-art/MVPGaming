@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MVP Gaming | P2P Wagering</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0f172a; color: white; }
+        .gold-border { border-color: #fbbf24; }
+    </style>
+</head>
+<body class="font-sans">
+    <nav class="p-6 border-b border-gray-800 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-amber-500">MVP GAMING</h1>
+        <div class="flex items-center gap-4">
+            <span class="bg-gray-800 px-4 py-2 rounded-lg text-sm">Wallet: <span class="text-green-400">$50.00</span></span>
+            <div class="w-10 h-10 bg-amber-500 rounded-full flex items-center justify-center font-bold">LJ</div>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto mt-10 p-4">
+        <h2 class="text-3xl font-bold mb-6">Open Challenges</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-gray-800 p-6 rounded-xl border-l-4 gold-border shadow-lg">
+                <div class="flex justify-between items-start mb-4">
+                    <span class="text-xs font-semibold bg-blue-600 px-2 py-1 rounded">MADDEN 26</span>
+                    <span class="text-xl font-bold text-green-400">$10.00</span>
+                </div>
+                <p class="text-gray-400 text-sm mb-4">Host: <span class="text-white">ChaseMac_99</span></p>
+                <button class="w-full bg-amber-500 hover:bg-amber-600 text-black font-bold py-2 rounded-lg transition">Accept Challenge</button>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-xl border-l-4 border-red-500 shadow-lg opacity-75">
+                <div class="flex justify-between items-start mb-4">
+                    <span class="text-xs font-semibold bg-purple-600 px-2 py-1 rounded">R6 SIEGE</span>
+                    <span class="text-xl font-bold text-green-400">$20.00</span>
+                </div>
+                <p class="text-gray-400 text-sm mb-4">Host: <span class="text-white">SilentScope</span></p>
+                <button class="w-full bg-gray-600 cursor-not-allowed text-white font-bold py-2 rounded-lg">Match In Progress</button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
